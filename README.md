@@ -10,9 +10,8 @@ I'm co-founder and CTO at **CUBIK**, where I develop computer vision and on-devi
 
 | Project | What to look at |
 | --- | --- |
-| [HCI Playground / COMPGame](https://github.com/wilson-cheng1110/compgame-fyp) | Next.js/TypeScript and Python/FastAPI application with 26 interactive learning games, progress workflows and a RAG tutor. Includes ongoing application maintenance and automated tests. |
-| [Local AI Tutor](https://github.com/wilson-cheng1110/Smart_tutor) | Flask application combining local LLM inference, retrieval, spaced-repetition flashcards, algorithm visualisation and Docker packaging. |
 | [SkyPulse](https://github.com/wilson-cheng1110/SkyPulse-HKG) | Cloud-computing group project connecting PySpark data processing, XGBoost models, Python APIs and a flight-data dashboard on AWS. |
+| [Local AI Tutor](https://github.com/wilson-cheng1110/Smart_tutor) | Flask application combining local LLM inference, retrieval, spaced-repetition flashcards, algorithm visualisation and Docker packaging. |
 | [Worldcast](https://github.com/wilson-cheng1110/WorldPredict) | Integration prototype connecting open-source news and multi-agent simulation tools through a JavaScript application, progress updates and notifications. |
 
 ## Engineering and AI
@@ -22,7 +21,7 @@ I'm co-founder and CTO at **CUBIK**, where I develop computer vision and on-devi
 - **Delivery and maintenance:** AWS, Docker, Git, regression testing, browser tests and existing-codebase improvements.
 - **LLM applications:** retrieval-augmented generation, local inference and learning tools.
 
-At PolyU, I also develop and maintain learning and remote-laboratory applications, including HCI Playground and Borderless Lab365. Earlier internships at MTR and EMSD involved technical analysis, documentation and requirements work.
+At PolyU, I also develop and maintain learning and remote-laboratory applications, from user-facing features to automated tests. Earlier internships at MTR and EMSD involved technical analysis, documentation and requirements work.
 
 BSc (Hons) Computer Science, Minor in Information Security, **The Hong Kong Polytechnic University** — expected June 2027. Based in Hong Kong.
 
