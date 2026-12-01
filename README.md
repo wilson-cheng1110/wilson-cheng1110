@@ -1,30 +1,38 @@
-# Cheng Wui Sum (Wilson Cheng)
+# Cheng Wui Sum · Wilson Cheng · 鄭匯琛
 
 **Full-Stack Software Engineering · Computer Vision & Edge AI**
 
-I'm Cheng Wui Sum, also known as Wilson Cheng, a software developer based in Hong Kong. I build and maintain applications that connect AI models, mobile devices, cloud services and useful interfaces. My work covers new development, debugging, refactoring, automated testing and deployment.
+I build and maintain full-stack software and AI systems—from model development and evaluation to mobile apps, cloud services and user-facing interfaces. My work combines computer vision, on-device inference and retrieval-augmented applications with debugging, refactoring, automated testing and deployment.
 
-I'm co-founder and CTO at **CUBIK**, where I develop computer vision and on-device inference alongside the Swift/CoreML app, AWS backend and React/TypeScript analytics console for airline food-waste measurement.
+At **CUBIK**, I’m co-founder, CTO and the engineer developing an offline airline food-waste measurement system. I develop object-detection and image-classification models and integrate on-device inference into a Swift/CoreML app, with AWS services and a React/TypeScript analytics console.
 
-## Selected public projects
+[Explore my portfolio](https://portfolio-phi-seven-35.vercel.app/) · [LinkedIn](https://www.linkedin.com/in/wui-sum-cheng/) · [CUBIK](https://cubik.com.hk/)
 
-| Project | What to look at |
+## Selected public work
+
+| Project | Engineering and AI work |
 | --- | --- |
-| [SkyPulse](https://github.com/wilson-cheng1110/SkyPulse-Portfolio) | Public source edition of a cloud-computing group project: PySpark pipelines, predictive models, Python APIs and flight-data dashboards. |
-| [Local AI Tutor](https://github.com/wilson-cheng1110/Local-AI-Tutor) | Public source edition of a Flask application combining local LLM inference, retrieval, spaced repetition, algorithm visualisation and Docker packaging. |
-| [Worldcast](https://github.com/wilson-cheng1110/Worldcast) | Integration prototype connecting open-source news and multi-agent simulation tools through a JavaScript application, progress updates and notifications. |
+| [SkyPulse](https://github.com/wilson-cheng1110/SkyPulse-Portfolio) | Public source edition of a university group project: Python APIs, PySpark data pipelines, feature engineering, predictive modelling and flight-data dashboards. |
+| [Local AI Tutor](https://github.com/wilson-cheng1110/Local-AI-Tutor) | Public source edition of a university group project: a Flask application connecting local LLMs, document retrieval, storage, spaced repetition and a browser interface. |
+| [Worldcast](https://github.com/wilson-cheng1110/Worldcast) | A JavaScript integration prototype connecting independent upstream event feeds and AI simulation tools, with job orchestration, streamed progress and notifications. |
 
-## Engineering and AI
+These repositories explain their scope, setup and limitations. Group work and integration prototypes are identified; sample data and fixture demonstrations are distinguished from live or model-backed operations.
 
-- **Applications:** Python, TypeScript, JavaScript, React/Next.js, FastAPI, Flask and SQL.
-- **Computer vision and edge AI:** object detection, image classification, model evaluation, Swift/CoreML integration and on-device inference.
-- **Delivery and maintenance:** AWS, Docker, Git, regression testing, browser tests and existing-codebase improvements.
-- **LLM applications:** retrieval-augmented generation, local inference and learning tools.
+## Engineering and AI capabilities
 
-At PolyU, I also develop and maintain learning and remote-laboratory applications, from user-facing features to automated tests. Earlier internships at MTR and EMSD involved technical analysis, documentation and requirements work.
+- **Full-stack applications:** Python, TypeScript, JavaScript, React/Next.js, FastAPI, Flask and SQL.
+- **Computer vision and edge AI:** object detection, image classification, model development and evaluation, Swift/CoreML integration and offline inference.
+- **LLM applications:** local language models, retrieval-augmented generation and AI learning tools.
+- **Delivery and maintenance:** AWS, Docker, Git, debugging, refactoring, regression testing, browser tests and deployment.
 
-BSc (Hons) Computer Science, Minor in Information Security, **The Hong Kong Polytechnic University** — expected June 2027. Based in Hong Kong.
+My university engineering work includes developing and maintaining live learning and remote-laboratory applications: AI tutoring and retrieval, shared interface components, camera previews, experiment controls and automated tests.
 
-[LinkedIn](https://www.linkedin.com/in/wui-sum-cheng/) · [CUBIK](https://cubik.com.hk/)
+## Publication and public coverage
 
-*This profile highlights public repositories and high-level professional work. Proprietary implementations, operational data and private project materials are not included.*
+Sole author of [SkyWasteTracker](https://doi.org/10.4018/979-8-2600-0701-3.ch004), an IGI book chapter on edge-cloud architecture for connectivity-constrained aviation environments, in *Real-Time Robotics With IoT and Edge AI* (2026).
+
+[My portfolio](https://portfolio-phi-seven-35.vercel.app/#coverage) brings together the publication, SCMP/HK01 coverage and project case studies.
+
+Based in Hong Kong. BSc (Hons) Computer Science, Minor in Information Security, **The Hong Kong Polytechnic University** — expected June 2027.
+
+**Have a technical challenge or an opportunity in mind? [Let’s talk.](https://portfolio-phi-seven-35.vercel.app/#contact)**
