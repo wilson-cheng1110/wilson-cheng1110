@@ -14,7 +14,7 @@ At **CUBIK**, I’m co-founder, CTO and the engineer developing an offline airli
 | --- | --- |
 | [SkyPulse](https://github.com/wilson-cheng1110/SkyPulse-Portfolio) | Public source edition of a university group project: Python APIs, PySpark data pipelines, feature engineering, predictive modelling and flight-data dashboards. |
 | [Local AI Tutor](https://github.com/wilson-cheng1110/Local-AI-Tutor) | Public source edition of a university group project: a Flask application connecting local LLMs, document retrieval, storage, spaced repetition and a browser interface. |
-| [Worldcast](https://github.com/wilson-cheng1110/Worldcast) | A JavaScript integration prototype connecting independent upstream event feeds and AI simulation tools, with job orchestration, streamed progress and notifications. |
+| [Worldcast](https://github.com/wilson-cheng1110/Worldcast) | A local JavaScript integration prototype with fixture event feeds and simulation jobs, orchestration, streamed progress, notifications and optional local LLM processing. Real upstream integration remains unverified. |
 
 These repositories explain their scope, setup and limitations. Group work and integration prototypes are identified; sample data and fixture demonstrations are distinguished from live or model-backed operations.
 
